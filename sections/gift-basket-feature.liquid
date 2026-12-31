@@ -190,18 +190,18 @@
     { "type": "text", "id": "sold_out_label", "label": "Sold out label", "default": "Sold out" },
     { "type": "header", "content": "Image" },
     { "type": "image_picker", "id": "image", "label": "Image", "info": "Defaults to the Two Blends basket's featured image." },
-    { "type": "text", "id": "image_alt", "label": "Image alt text (fallback)", "default": "The Christmas Morning Gift Basket with coffee, a verse mug, a gratitude journal and a devotion card" },
+    { "type": "text", "id": "image_alt", "label": "Image alt text (fallback)", "default": "A gift basket with coffee, a verse mug, a gratitude journal and a devotion card" },
     { "type": "header", "content": "Copy" },
-    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Limited Christmas pre-order" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "A Christmas Morning, Wrapped and Ready" },
-    { "type": "textarea", "id": "body", "label": "Body", "default": "Two holiday blends, a verse mug, a gratitude journal, and a little chocolate for the season, gathered in a basket and sent with a devotion for the first quiet cup of Christmas." },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Gift basket" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "A gift basket, wrapped and ready" },
+    { "type": "textarea", "id": "body", "label": "Body", "default": "Coffee and a devotion card, packed in a basket." },
     { "type": "text", "id": "list_label", "label": "Contents list label (screen readers)", "default": "What's in the basket" },
-    { "type": "text", "id": "trust", "label": "Trust line", "default": "Pre-order · Ships by Dec 10 · Order by Dec 7 for Christmas · Flat $14.95 shipping" },
+    { "type": "text", "id": "trust", "label": "Trust line", "default": "Flat $14.95 shipping" },
     { "type": "header", "content": "Countdown" },
-    { "type": "checkbox", "id": "show_countdown", "label": "Show countdown", "default": true },
-    { "type": "text", "id": "deadline", "label": "Order-by date and time", "default": "2026-12-07T23:59:59-05:00", "info": "Format: 2026-12-07T23:59:59-05:00 (Eastern time)." },
-    { "type": "text", "id": "countdown_prefix", "label": "Countdown label", "default": "Order for Christmas delivery in" },
-    { "type": "text", "id": "late_message", "label": "Message after the order-by date", "default": "Last few baskets, ships next day" }
+    { "type": "checkbox", "id": "show_countdown", "label": "Show countdown", "default": false },
+    { "type": "text", "id": "deadline", "label": "Order-by date and time", "default": "", "info": "Leave blank to hide the countdown. Format: 2026-12-07T23:59:59-05:00 (Eastern time)." },
+    { "type": "text", "id": "countdown_prefix", "label": "Countdown label", "default": "" },
+    { "type": "text", "id": "late_message", "label": "Message after the order-by date", "default": "" }
   ],
   "blocks": [
     { "type": "item", "name": "Contents item", "settings": [ { "type": "text", "id": "text", "label": "Text", "default": "Basket item" } ] }
@@ -210,7 +210,7 @@
     {
       "name": "Gift basket feature",
       "blocks": [
-        { "type": "item", "settings": { "text": "Emmanuel and/or Joy to the World, 12 oz" } },
+        { "type": "item", "settings": { "text": "12 oz coffee, your choice of blend" } },
         { "type": "item", "settings": { "text": "Bible-verse ceramic mug" } },
         { "type": "item", "settings": { "text": "Linen gratitude journal" } },
         { "type": "item", "settings": { "text": "Leather Bible-verse bookmark" } },

@@ -168,66 +168,10 @@
         "button_label": "Shop all gear",
         "limit": 4
       }
-    },
-    "gift-baskets": {
-      "type": "gift-basket-feature",
-      "blocks": {
-        "i1": {
-          "type": "item",
-          "settings": {
-            "text": "Emmanuel and/or Joy to the World, 12 oz"
-          }
-        },
-        "i2": {
-          "type": "item",
-          "settings": {
-            "text": "Bible-verse ceramic mug"
-          }
-        },
-        "i3": {
-          "type": "item",
-          "settings": {
-            "text": "Linen gratitude journal"
-          }
-        },
-        "i4": {
-          "type": "item",
-          "settings": {
-            "text": "Leather Bible-verse bookmark"
-          }
-        },
-        "i5": {
-          "type": "item",
-          "settings": {
-            "text": "Chocolate-covered espresso beans"
-          }
-        },
-        "i6": {
-          "type": "item",
-          "settings": {
-            "text": "Devotion card in a woven rope basket"
-          }
-        }
-      },
-      "block_order": [
-        "i1",
-        "i2",
-        "i3",
-        "i4",
-        "i5",
-        "i6"
-      ],
-      "settings": {
-        "below_hero": true,
-        "anchor": "gift-baskets",
-        "product_two": "christmas-morning-gift-basket-two-blends",
-        "product_one": "christmas-morning-gift-basket-single-bag"
-      }
     }
   },
   "order": [
     "v2",
-    "gift-baskets",
     "gear",
     "guarantee",
     "gift-card-cta",

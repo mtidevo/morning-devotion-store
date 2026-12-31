@@ -55,8 +55,16 @@
     "gb_two_blend_product": "christmas-morning-gift-basket-two-blends",
     "gb_blend_collection": "coffee",
     "gb_holiday_collection": "seasonal",
-    "gb_default_first": "emmanuel",
-    "gb_default_second": "joy-to-the-world",
-    "gb_addon_product": "christmas-morning-gift-basket-single-bag"
+    "gb_default_first": "new-mercies",
+    "gb_default_second": "blossom",
+    "gb_addon_product": "christmas-morning-gift-basket-single-bag",
+    "gb_addon_enabled": false,
+    "gb_addon_text": "Add a gift basket.",
+    "gb_discount_two": 0,
+    "gb_discount_one": 0,
+    "gb_cart_note": "Ships separately from other items",
+    "gb_shipping_text": "Assembled by hand. Shipping is a flat $14.95. The basket ships separately from other items.",
+    "gb_details_text": "A gift basket assembled by hand, with coffee and a devotion card. Shipping is a flat $14.95, and it ships separately from other items.",
+    "gb_perk_shipping": "Flat $14.95 shipping"
   }
 }

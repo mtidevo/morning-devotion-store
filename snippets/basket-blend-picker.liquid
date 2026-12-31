@@ -51,7 +51,7 @@
   <legend>{{ settings.gb_picker_heading | default: 'Choose your blends' }}</legend>
   {%- if settings.gb_picker_help != blank -%}<p class="bbp__help">{{ settings.gb_picker_help }}</p>{%- endif -%}
   {%- for prop in labels -%}
-    {%- if forloop.first -%}{%- assign def = settings.gb_default_first.title | default: 'Emmanuel' -%}{%- else -%}{%- assign def = settings.gb_default_second.title | default: 'Joy to the World' -%}{%- endif -%}
+    {%- if forloop.first -%}{%- assign def = settings.gb_default_first.title | default: 'New Mercies' -%}{%- else -%}{%- assign def = settings.gb_default_second.title | default: 'Blossom' -%}{%- endif -%}
     {%- if two -%}{%- assign shown = prop -%}{%- else -%}{%- assign shown = shown_label_one -%}{%- endif -%}
     <div class="bbp__field">
       <label for="bbp-{{ uid }}-{{ forloop.index }}">{{ shown }} <span aria-hidden="true">*</span></label>
