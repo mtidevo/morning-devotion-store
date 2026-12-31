@@ -34,7 +34,10 @@
   if has_basket
     assign show = false
   endif
-  assign blend = settings.gb_default_first.title | default: 'Emmanuel'
+  assign blend = settings.gb_default_first.title | default: 'New Mercies'
+  if settings.gb_default_first == blank or settings.gb_default_first.available == false
+    assign show = false
+  endif
   assign v = gb.selected_or_first_available_variant
 -%}
 {%- if show -%}

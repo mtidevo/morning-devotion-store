@@ -213,13 +213,13 @@
         "type": "product",
         "id": "gb_default_first",
         "label": "Default first blend",
-        "info": "Preselected. Usually Emmanuel."
+        "info": "Preselected. Use an active year-round blend, such as New Mercies."
       },
       {
         "type": "product",
         "id": "gb_default_second",
         "label": "Default second blend",
-        "info": "Preselected. Usually Joy to the World."
+        "info": "Preselected. Use an active year-round blend, such as Blossom."
       },
       {
         "type": "text",
@@ -277,7 +277,7 @@
         "type": "checkbox",
         "id": "gb_addon_enabled",
         "label": "Show the gift basket add-on",
-        "default": true
+        "default": false
       },
       {
         "type": "product",
@@ -289,7 +289,7 @@
         "type": "text",
         "id": "gb_addon_text",
         "label": "Message",
-        "default": "Make it a gift: add a Christmas Morning Gift Basket."
+        "default": "Add a gift basket."
       },
       {
         "type": "text",
@@ -318,14 +318,14 @@
         "type": "number",
         "id": "gb_discount_two",
         "label": "Two Bag basket discount ($)",
-        "default": 14,
+        "default": 0,
         "info": "Match the automatic discount in Shopify. Shown in red on the homepage, shop page, product page and cart add-on."
       },
       {
         "type": "number",
         "id": "gb_discount_one",
         "label": "Single Bag basket discount ($)",
-        "default": 9
+        "default": 0
       },
       {
         "type": "text",
@@ -351,7 +351,7 @@
         "type": "text",
         "id": "gb_cart_note",
         "label": "Cart line note for baskets",
-        "default": "Christmas pre-order · ships by Dec 10"
+        "default": "Ships separately from other items"
       },
       {
         "type": "header",
@@ -361,19 +361,19 @@
         "type": "textarea",
         "id": "gb_shipping_text",
         "label": "Shipping tab",
-        "default": "Christmas pre-order. Baskets are assembled in Wooster, Ohio, and ship in batches by Dec 10. Order by Monday, Dec 7 for Christmas delivery. Shipping is a flat $14.95. Baskets ship separately from any other coffee in your order."
+        "default": "Assembled by hand. Shipping is a flat $14.95. The basket ships separately from other items."
       },
       {
         "type": "textarea",
         "id": "gb_details_text",
         "label": "Details tab",
-        "default": "A ready-to-give Christmas basket: our holiday coffee in 12 oz bags, a Bible-verse ceramic mug, a linen gratitude journal, a leather Bible-verse bookmark, chocolate-covered espresso beans and a devotion card, nestled in a woven rope basket."
+        "default": "A gift basket assembled by hand, with coffee and a devotion card. Shipping is a flat $14.95, and it ships separately from other items."
       },
       {
         "type": "text",
         "id": "gb_perk_shipping",
         "label": "Shipping perk line",
-        "default": "Flat $14.95 shipping · ships by Dec 10"
+        "default": "Flat $14.95 shipping"
       },
       {
         "type": "text",

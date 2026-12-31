@@ -4,7 +4,6 @@
 {%- assign img_sill = 'fem-scene-windowsill-trio.jpg' | file_img_url: '1600x' -%}
 {%- assign img_read = 'fem-scene-evening-reading.jpg' | file_img_url: '1200x' -%}
 {%- assign img_porch = 'fem-scene-porch-dawn.jpg' | file_img_url: '2000x' -%}
-{%- assign img_xmas = 'fem-scene-christmas.jpg' | file_img_url: '1800x' -%}
 {%- assign img_roast = 'fem-scene-roastery.jpg' | file_img_url: '1600x' -%}
 
 <style>
@@ -192,7 +191,7 @@
       <div class="v2-rail__nav" data-reveal style="--d:.16s;align-items:center"><a class="v2-btn v2-btn--line" href="/collections/coffee" style="margin-right:6px">Shop all coffee</a><button type="button" aria-label="Previous" data-rail="-1">←</button><button type="button" aria-label="Next" data-rail="1">→</button></div>
     </div>
     {%- comment -%} Pulls every product in the Coffee collection, so new coffees appear automatically. Known coffees get a matching tint; new ones rotate through the palette. {%- endcomment -%}
-    {%- assign tint_handles = 'new-mercies,rise-shine,steadfast,abide,grateful-heart,anchored,emmanuel,joy-to-the-world' | split: ',' -%}
+    {%- assign tint_handles = 'new-mercies,rise-shine,steadfast,abide,grateful-heart,anchored,blossom,still-waters' | split: ',' -%}
     {%- assign tints = '#6f8a74,#e3c98f,#3b3d44,#d9cfb8,#8a3b3f,#3d5a78,#5a4470,#b5414a' | split: ',' -%}
     {%- assign rail_products = collections['coffee'].products -%}
     {%- assign seasonal_handles = collections['seasonal'].products | map: 'handle' | join: ',' | prepend: ',' | append: ',' -%}
@@ -206,7 +205,7 @@
           {%- assign hk = h | prepend: ',' | append: ',' -%}
           <a class="v2-card" href="{{ p.url }}" data-reveal style="--d:{{ forloop.index0 | times: 0.06 }}s;--tint:{{ tint }}">
             <div class="v2-card__stage{% if h contains '-pods' %} v2-card__stage--pods{% endif %}">{% render 'roast-chip', product: p %}
-              {%- if h == 'new-mercies' -%}<span class="v2-card__badge">Start here</span>{%- elsif seasonal_handles contains hk -%}<span class="v2-card__badge">Christmas only</span>{%- endif -%}
+              {%- if h == 'new-mercies' -%}<span class="v2-card__badge">Start here</span>{%- elsif seasonal_handles contains hk -%}<span class="v2-card__badge">Seasonal</span>{%- endif -%}
               <img src="{{ p.featured_image | image_url: width: 700 }}" alt="{{ p.featured_image.alt | escape }}" loading="lazy">
             </div>
             <div class="v2-card__info">
@@ -257,14 +256,14 @@
     </div>
   </section>
 
-  {%- comment -%} SEASONAL {%- endcomment -%}
+  {%- comment -%} NEW YEAR {%- endcomment -%}
   <section class="v2-season">
-    <div style="position:relative"><img src="{{ img_xmas }}" alt="Emmanuel and Joy to the World on a candlelit Christmas table" loading="lazy" data-reveal="scale">{% render 'scene-shop', scene: 'fem-scene-christmas.jpg', cover: false, align: 'right' %}</div>
+    <div style="position:relative"><img src="{{ img_kitchen }}" alt="Coffee and an open Bible on a kitchen table" loading="lazy" data-reveal="scale"></div>
     <div class="v2-season__txt v2-wrap">
-      <p class="v2-eyebrow" style="color:var(--gold-l)" data-reveal>Here for Christmas only</p>
-      <h2 data-reveal style="--d:.08s">Emmanuel &amp; Joy to the World</h2>
-      <p data-reveal style="--d:.16s">A warm spiced holiday blend and a peppermint dark-chocolate roast, each with an Advent devotion on the back. Gone after Christmas.</p>
-      <div data-reveal style="--d:.24s"><a class="v2-btn v2-btn--gold" href="/collections/seasonal">Shop the season</a></div>
+      <p class="v2-eyebrow" style="color:var(--gold-l)" data-reveal>New year</p>
+      <h2 data-reveal style="--d:.08s">A new devotion every month</h2>
+      <p data-reveal style="--d:.16s">Subscribe and every bag comes with a new devotion on the back. It changes every month.</p>
+      <div data-reveal style="--d:.24s"><a class="v2-btn v2-btn--gold" href="/pages/build-your-box">Build your box</a></div>
     </div>
   </section>
 </div>

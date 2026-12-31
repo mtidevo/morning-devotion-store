@@ -128,7 +128,7 @@
 
         <nav class="coll-jump" aria-label="Jump to a group">
           {%- if n_bags > 0 -%}<a href="#coll-bags">Coffee bags <span>{{ n_bags }}</span></a>{%- endif -%}
-          {%- if n_season > 0 -%}<a href="#coll-seasonal">Christmas only <span>{{ n_season }}</span></a>{%- endif -%}
+          {%- if n_season > 0 -%}<a href="#coll-seasonal">Seasonal <span>{{ n_season }}</span></a>{%- endif -%}
           {%- if n_pods > 0 -%}<a href="#coll-pods">K-Cup&reg; pods <span>{{ n_pods }}</span></a>{%- endif -%}
           {%- if n_gifts > 0 -%}<a href="#coll-gifts">Gift cards <span>{{ n_gifts }}</span></a>{%- endif -%}
         </nav>
@@ -142,7 +142,7 @@
         {%- endif -%}
         {%- if n_season > 0 -%}
           <div class="coll-group" id="coll-seasonal">
-            <div class="coll-group__head"><h2>Christmas only</h2><p>Here for the season, gone after Christmas</p></div>
+            <div class="coll-group__head"><h2>Seasonal</h2><p>Here for a short season</p></div>
             <div class="pricing-grid" data-full-rows>{{ g_season }}</div>
             <div class="grid-more" data-grid-more hidden><button type="button" class="btn btn-edge">Show more</button></div>
           </div>
